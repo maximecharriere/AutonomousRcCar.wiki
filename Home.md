@@ -8,7 +8,8 @@ Nowadays, the theme of **autonomous cars** is becoming increasingly important in
 1. [Obstacle detection](https://github.com/maximecharriere/AutonomousRcCar/wiki/Obstacle-detection)
 
 ### System and algorithms
-A 1/10th scale **electric car** was used, with an on-board computer (*Raspberry Pi 4*), a neural network processor (*Coral USB Accelerator*), a camera, a distance sensor and a battery.
+A 1/10th scale **electric car** was used, with an on-board computer (*Raspberry Pi 4*), a neural network processor (*Coral USB Accelerator*), a camera, a distance sensor and a battery.  
+<img src="https://github.com/maximecharriere/AutonomousRcCar/blob/master/Images/Doc/CarComponents.png" alt="Car picture" width=50%></img>
 
 The road is tracked by an image processing which isolates the lines and determines the trajectory and curvature of the road.
 
