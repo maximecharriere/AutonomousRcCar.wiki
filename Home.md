@@ -1,4 +1,4 @@
-<img src="https://github.com/maximecharriere/AutonomousRcCar/blob/master/Images/Doc/Voiture.png" alt="Car picture" width=70%></img>
+<img src="https://github.com/maximecharriere/AutonomousRcCar/blob/master/Images/Doc/car.jpg" alt="Car picture" width=70%></img>
 ## Abstract
 
 ### Context and objectives
