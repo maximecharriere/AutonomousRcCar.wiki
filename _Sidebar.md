@@ -4,7 +4,7 @@
   * SBC
   * Sensor
   * Battery
-* RPi installation  
+* [RPi installation](https://github.com/maximecharriere/AutonomousRcCar/wiki/Installation)  
   * Raspian
   * SSH with key
   * VNC Viewer
