@@ -5,6 +5,7 @@
   * Sensor
   * Battery
 * [RPi installation](https://github.com/maximecharriere/AutonomousRcCar/wiki/Installation)  
+  * [Start / Stop / Connect to RPi](https://github.com/maximecharriere/AutonomousRcCar/wiki/Connect-to-the-car)
   * Raspian
   * SSH with key
   * VNC Viewer
