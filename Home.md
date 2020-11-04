@@ -30,3 +30,18 @@ The traffic sign detection algorithm uses a camera and **three artificial neural
 **Obstacle detection** uses a simple process and therefore has a very low latency. However, objects of a certain shape and small size are not detected systematically.  
 **Traffic sign detection** is fast and reliable thanks to the robustness of the algorithm and the use of a processor specially designed for processing neural networks.  
 **Road tracking** is currently not fast and reliable enough, as image processing is very resource-intensive for the processor.
+
+## More informations
+This work was done as part of my **Bachhelor thesis**. Find the final report [here](https://github.com/maximecharriere/AutonomousRcCar/raw/master/TB%20documents/Rapport/Rapport.pdf) (only in french, sorry).  
+
+## LET'S START !
+First of all, we will [build the car, the road and the signs](https://github.com/maximecharriere/AutonomousRcCar/wiki/Hardware).  
+Then we will [install the raspberry](https://github.com/maximecharriere/AutonomousRcCar/wiki/Installation).  
+Once everything is ready, the programming can begin. 
+I will start by explaining the [structure of my program](https://github.com/maximecharriere/AutonomousRcCar/wiki/Program-structure) so that you can get off to a good start.  
+It will then be time to tackle the three main algorithms:
+* [Road tracking](https://github.com/maximecharriere/AutonomousRcCar/wiki/Road-tracking)  
+* [Traffic sign detection](https://github.com/maximecharriere/AutonomousRcCar/wiki/Signalling-detection)  
+* [Obstacle detection](https://github.com/maximecharriere/AutonomousRcCar/wiki/Obstacle-detection)  
+
+**Good luck!**
