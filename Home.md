@@ -37,11 +37,12 @@ This work was done as part of my **Bachhelor thesis**. Find the final report [he
 ## LET'S START !
 First of all, we will [build the car, the road and the signs](https://github.com/maximecharriere/AutonomousRcCar/wiki/Hardware).  
 Then we will [install the raspberry](https://github.com/maximecharriere/AutonomousRcCar/wiki/Installation).  
-Once everything is ready, the programming can begin. 
+Once everything is ready, the programming can begin.  
 I will start by explaining the [structure of my program](https://github.com/maximecharriere/AutonomousRcCar/wiki/Program-structure) so that you can get off to a good start.  
 It will then be time to tackle the three main algorithms:
 * [Road tracking](https://github.com/maximecharriere/AutonomousRcCar/wiki/Road-tracking)  
 * [Traffic sign detection](https://github.com/maximecharriere/AutonomousRcCar/wiki/Signalling-detection)  
 * [Obstacle detection](https://github.com/maximecharriere/AutonomousRcCar/wiki/Obstacle-detection)  
-
-**Good luck!**
+     
+   
+### **Good luck!**
