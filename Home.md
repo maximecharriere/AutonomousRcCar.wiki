@@ -32,7 +32,12 @@ The traffic sign detection algorithm uses a camera and **three artificial neural
 **Road tracking** is currently not fast and reliable enough, as image processing is very resource-intensive for the processor.
 
 ## More informations
+### My Bachelor thesis report
 This work was done as part of my **Bachhelor thesis**. Find the final report [here](https://github.com/maximecharriere/AutonomousRcCar/raw/master/TB%20documents/Rapport/Rapport.pdf) (only in french, sorry).  
+### My inspirations
+* [Self Driving RC Car](https://zhengludwig.wordpress.com/projects/self-driving-rc-car/) (by Zheng Wang)
+* [DeepPiCar](https://towardsdatascience.com/deeppicar-part-1-102e03c83f2c) (by David Tian)
+* [Curved Lane Detection](https://www.hackster.io/kemfic/curved-lane-detection-34f771) (by kemfic)
 
 ## LET'S START !
 First of all, we will [build the car, the road and the signs](https://github.com/maximecharriere/AutonomousRcCar/wiki/Hardware).  
