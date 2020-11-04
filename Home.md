@@ -18,9 +18,9 @@ The road is tracked by an image processing which isolates the lines and determin
 <img src="https://github.com/maximecharriere/AutonomousRcCar/blob/master/Images/Doc/Road.png" alt="Road tracking result" width=30%></img>
 
 The traffic sign detection algorithm uses a camera and **three artificial neural networks** to locate and classify signs.
-1. The first network predicts the probable position of traffic sign in the image.
-1. Then for each prediction, a **convolutional neural network** compute additional information from the image such as contrast, edges, shape, colour, etc. 
-1. The last network will use this data to classify the type of sign.
+1. In the first network, a **convolutional neural network** compute additional information from the image such as contrast, edges, shape, colour, etc. 
+1. Then with this inforamtions, a second network predicts the probable position of traffic sign in the image.
+1. The last network will then classify the type of sign at each predicted position
 
 <img src="https://github.com/maximecharriere/AutonomousRcCar/blob/master/Images/Doc/ObjectDetectionCorRogne.png" alt="Sign detection result" width=50%></img>
 
