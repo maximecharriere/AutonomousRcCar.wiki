@@ -8,9 +8,9 @@ The source code will be on the RPi, the code will be executed on the RPi, but ev
 
 # Copatibilities
 
-- [X] Linux
-- [X] Windows
-- [X] MacOS
+:heavy_check_mark: Linux  
+:heavy_check_mark: Windows  
+:heavy_check_mark: MacOS
 
 # Installation  
 
