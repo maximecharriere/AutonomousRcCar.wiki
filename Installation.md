@@ -1,1 +1,1 @@
-Work in progress
+Most installations process must run on Windows, MacOS and Linux. However, I tested them only on Windows.
