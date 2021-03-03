@@ -66,7 +66,7 @@ This way, you will be able to explore files in your RPi from your local OS file 
     sudo systemctl restart smbd
     ```
 
-# Connect to share folder
+# Connect to the shared folder
 
 ## On Windows
 
