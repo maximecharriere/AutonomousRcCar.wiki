@@ -8,7 +8,7 @@
   * [Start / Stop / Connect to RPi](../Connect-to-the-car)
   * Raspian
   * WiFi
-  * [Remote coding via SSH (with key)](../Remote-coding-via-SSH-with-key)
+  * [Remote coding via SSH (with key)](../Remote-coding-via-SSH-(with-key))
   * VNC Viewer
   * [Share folder with Samba](../Share-folder-with-Samba)
   * Bluetooth Controller
