@@ -8,7 +8,7 @@
   * [Start / Stop / Connect to RPi](https://github.com/maximecharriere/AutonomousRcCar/wiki/Connect-to-the-car)
   * Raspian
   * WiFi
-  * [Remote coding via SSH (with key)](https://github.com/maximecharriere/AutonomousRcCar/wiki/Remote-coding-via-SSH-with-key)
+  * [Remote coding via SSH (with key)](https://github.com/maximecharriere/AutonomousRcCar/wiki/Remote-coding-via-SSH-(with-key))
   * VNC Viewer
   * [Share folder with Samba](https://github.com/maximecharriere/AutonomousRcCar/wiki/Share-folder-with-Samba)
   * Bluetooth Controller
