@@ -24,7 +24,7 @@ On your local system
 
 1. You must be connected to the RPi by WiFi or Ethernet.  
 1. Open a terminal in your local OS  
-1. Type `ssh pi@raspberrypi.local` (`ssh {RPi username}@{RPi adrress}`)  
+1. Type `ssh pi@raspberrypi.local` 
 1. Enter the RPi pi user password (default: `raspberry`)
 1. If the connection was successful, you should be able to write bash commands to the RPi from your local OS.
 
@@ -33,7 +33,7 @@ That's why we going to use remote coding with VS Code (this article) and [share 
 
 # Authentication key  
 
-It is not practical to have to enter the username and password of the RPi every time you use it.
+It is not practical to enter the username and password of the RPi every time you use it.
 With an authentication key, your local machine and the RPi will trust each other.  
 
 ## On your local system
