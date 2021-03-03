@@ -18,7 +18,7 @@ On your local system
 
 1. Install an [OpenSSH compatible SSH client](https://code.visualstudio.com/docs/remote/troubleshooting#_installing-a-supported-ssh-client) (PuTTY is not supported).
 1. Install [Visual Studio Code](https://code.visualstudio.com).
-1. Install the ["Remote - SSH" VS Code extension](vscode:extension/ms-vscode-remote.remote-ssh).
+1. Install the ["Remote - SSH"](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) VS Code extension.
 
 # Test the connection to the RPi through SSH  
 
