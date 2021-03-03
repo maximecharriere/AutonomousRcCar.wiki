@@ -6,15 +6,21 @@ The source code will be on the RPi, the code will be executed on the RPi, but ev
 > **Note :**  
 > Remote coding does not allow to execute a graphical interface. So if you want to display, for example, the stream of the camera, you will have to go through VNC.
 
-# Installation
+# Copatibilities
+
+- [X] Linux
+- [X] Windows
+- [X] MacOS
+
+# Installation  
+
+On your local system  
 
 1. Install an [OpenSSH compatible SSH client](https://code.visualstudio.com/docs/remote/troubleshooting#_installing-a-supported-ssh-client) (PuTTY is not supported).
 1. Install [Visual Studio Code](https://code.visualstudio.com).
-1. Install the "Remote - SSH" VS Code extension.
+1. Install the ["Remote - SSH" VS Code extension](vscode:extension/ms-vscode-remote.remote-ssh).
 
-> <a class="tutorial-install-extension-btn" href="vscode:extension/ms-vscode-remote.remote-ssh">Install the Remote - SSH extension</a>
-
-# Connect to the RPi terminal through SSH  
+# Test the connection to the RPi through SSH  
 
 1. You must be connected to the RPi by WiFi or Ethernet.  
 1. Open a terminal in your local OS  
@@ -23,4 +29,46 @@ The source code will be on the RPi, the code will be executed on the RPi, but ev
 1. If the connection was successful, you should be able to write bash commands to the RPi from your local OS.
 
 It's not very practical to use the RPi, code and transfert file only via bash command.
-That's why we going to use remote coding with VS Code (this article) and share folder with Samba
+That's why we going to use remote coding with VS Code (this article) and [share folder with Samba](../Share-folder-with-Samba).
+
+# Authentication key  
+
+It is not practical to have to enter the username and password of the RPi every time you use it.
+With an authentication key, your local machine and the RPi will trust each other.  
+
+## On your local system
+
+Create a ssh key
+
+1. In a terminal, write `ssh-keygen`
+1. Save key in `../<USERNAME>/.ssh/id_rsa.pub`
+1. Don't enter passphrase (otherwise you will have to enter it every time you want to use the RPi)
+1. Copy the content of the `id_rsa.pub` file
+
+## On the RPi
+
+Use the remote terminal previously configured to write command on the RPi.
+
+1. create a .ssh folder in `/home/pi`
+
+    ```bash
+    cd /home/pi
+    mkdir .ssh
+    cd .ssh
+    ```
+
+1. Open a text editor with `nano` command
+1. Past the previous copied key
+1. Exit and save file as `authorized_keys` in `.ssh` folder
+
+# Code remotly with VS Code
+
+1. Open VS Code
+1. Run `Remote-SSH: Connect to Host…` from the Command Palette (CTRL+SHift+P)
+1. Add a host
+1. Enter `ssh pi@raspberrypi.local`
+1. Save config in `../<USERNAME>/.ssh/config`
+1. Connect to host and select `linux` OS
+1. After you see that the connection is established just choose `Open file...` or `Open folder...` to open your development directory on the raspberry.
+
+You can now use VS Code as if you were in local. Explore files, code, compile, debug, etc.
